@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoteller</title>
+    <link rel="stylesheet" href="stilark.css">
+
+    <style>
+        body {
+            height: 4000px;
+        }
+        .navbar {
+    width: 100%;
+    display: block;
+    transition: top 0.3s;
+    background-color: rgba(0, 0, 0, 0.4);
+    height: 70px;
+  } 
+        .bildeboks {
+             width: 100%;
+            height: 680px;
+            background-color: rgb(0,0,0,0.2);
+            background-image: url(bilder/topphotel.jpeg);
+            background-size: cover;
+            image-resolution: 100px;
+            image-rendering: optimizeQuality;
+}
+#teksttittel {
+    margin-top: 500px;
+    margin-left: 500px;
+    width: 400px;
+    height: 110px;
+    background-color: rgb(255, 255, 255);
+    color: teal;
+    text-align: center;
+    display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  font-family: fantasy;
+  font-size: 44px;
+  border-radius: 20px;
+  position:relative;
+  
+
+}
+
+#margin {
+  content: "";
+  height: 4px;
+  width: 29%;
+  background: teal;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  transition: 0.5s;
+  background-color: teal;
+  margin-left: 500px;
+  margin-bottom: 90px;
+}
+#introduksjon {
+    margin-top: 120px;
+    width: 97.5%;
+    height: 100px;
+    
+    text-align: center;
+    display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  font-family: fantasy;
+  font-size: 20px;
+  line-height: 35px;
+}
+.marginboks {
+    height: 100px;
+}
+.marginboks2 {
+    height: 200px;
+}
+.hotellmal {
+    height: 400px;
+    width: 100%;
+    margin-bottom: 50px;
+}
+.hotellmal {
+    height: 400px;
+    width: 100%;
+    margin-bottom: -50px;
+}
+.hotelltekst {
+    width: 60%;
+    height: 1%;
+    float: left;
+    
+}
+.hotelltekst1 {
+    width: 60%;
+    height: 1%;
+    float: left;
+    margin-bottom: 40px;
+   
+}
+.slidershow {
+    width: 50%;
+    height: 10%;
+    float: left;
+    margin-top: 710px;
+    margin-left: 330px;
+}
+.slidershow {
+            border-radius: 170px;
+        }
+        .slidershow:hover {
+            border-radius: 0px;
+            transition: 0.5s;
+        }
+        .slidershow {
+            width: 660px;
+            height: 470px;
+            overflow: hidden;
+        }
+        .middle {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,50%);
+        }
+        .navigation {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+        }
+        .bar {
+            width: 50px;
+            height: 10px;
+            border: 2px solid#fff;
+            margin: 6px;
+            cursor:pointer;
+            transition: 0.4s;
+        }
+        .bar:hover {
+            background: #fff
+        }
+        input[name="r"] {
+            position: absolute;
+            visibility: hidden;
+        }
+        .slides {
+            width: 300%;
+            height: 100%;
+            display: flex;
+        }
+        .slide {
+            width: 33.617%;
+            transition: 0.6s;
+        }
+        .slide img{
+            width: 100%;
+            height: 100%;
+        }
+        #r1:checked ~ .s1 {
+            margin-left: 0;
+        }
+        #r2:checked ~ .s1 {
+            margin-left: -34%;
+        }
+        #r3:checked ~ .s1 {
+            margin-left: -67%;
+        }
+
+
+
+
+
+    
+}
+.slidershow1 {
+    width: 50%;
+    height: 100%;
+    float: left;
+
+}
+.slidershow1 {
+            border-radius: 170px;
+           
+        }
+        .slidershow1:hover {
+            border-radius: 0px;
+            transition: 0.5s;
+        }
+        .slidershow1 {
+            width: 660px;
+            height: 470px;
+            overflow: hidden;
+            margin-top: 1600px;
+            margin-left: 350px;
+        }
+        .middle1 {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,50%);
+        }
+        .navigation1 {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+        }
+        .bar1 {
+            width: 50px;
+            height: 10px;
+            border: 2px solid#fff;
+            margin: 6px;
+            cursor:pointer;
+            transition: 0.4s;
+        }
+        .bar1:hover {
+            background: #fff
+        }
+        input[name="l"] {
+            position: absolute;
+            visibility: hidden;
+        }
+        .slides1 {
+            width: 300%;
+            height: 100%;
+            display: flex;
+        }
+        .lside1 {
+            width: 33.617%;
+            transition: 0.6s;
+        }
+        .lside1 img{
+            width: 100%;
+            height: 100%;
+        }
+        #l1:checked ~ .l1 {
+            margin-left: 0;
+        }
+        #l2:checked ~ .l1 {
+            margin-left: -34%;
+        }
+        #l3:checked ~ .l1 {
+            margin-left: -67%;
+        }
+
+
+
+
+          
+}
+.slidershow2 {
+    width: 50%;
+    height: 10%;
+    float: left;
+    
+}
+.slidershow2 {
+            border-radius: 170px;
+        }
+        .slidershow2:hover {
+            border-radius: 0px;
+            transition: 0.5s;
+        }
+        .slidershow2 {
+            width: 660px;
+            height: 470px;
+            overflow: hidden;
+            margin-top: 2520px;
+            margin-left: 350px;
+        }
+        .middle2 {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,50%);
+        }
+        .navigation2 {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+        }
+        .bar2 {
+            width: 50px;
+            height: 10px;
+            border: 2px solid#fff;
+            margin: 6px;
+            cursor:pointer;
+            transition: 0.4s;
+        }
+        .bar2:hover {
+            background: #fff
+        }
+        input[name="u"] {
+            position: absolute;
+            visibility: hidden;
+        }
+        .slides2 {
+            width: 300%;
+            height: 100%;
+            display: flex;
+        }
+        .sidde1 {
+            width: 33.617%;
+            transition: 0.6s;
+        }
+        .sidde1 img{
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+        }
+        #u1:checked ~ .u1 {
+            margin-left: 0;
+        }
+        #u2:checked ~ .u1 {
+            margin-left: -34%;
+        }
+        #u3:checked ~ .u1 {
+            margin-left: -67%;
+        }
+
+
+  
+
+
+
+
+
+
+        .tekstentittel {
+            color: teal;
+            font-size: 38px;
+            font-family: fantasy;
+            text-align: center;
+            margin-top: 170px;
+            margin-right: 110px;
+        }
+        .tittel {
+            color: teal;
+            font-size: 30px;
+            font-family: fantasy;
+            text-align: center;
+            margin-top: -50px;
+        }
+        .tekstentittel1 {
+            color: teal;
+            font-size: 38px;
+            font-family: fantasy;
+            text-align: center;
+            margin-top: -100px;
+            margin-right: 145px;
+        }
+        .tekstentittel3 {
+            color: teal;
+            font-size: 38px;
+            font-family: fantasy;
+            text-align: center;
+            margin-top: -140px;
+            margin-right: 150px;
+        }
+        .tekstentittel4 {
+            color: teal;
+            font-size: 38px;
+            font-family: fantasy;
+            text-align: center;
+            margin-top: 190px;
+            margin-right: 150px;
+        }
+        .teksttittel {
+            color: teal;
+            font-size: 25px;
+            font-family: fantasy;
+            margin-left: 240px;
+        }
+        .teksttittel3 {
+            color: teal;
+            font-size: 25px;
+            font-family: fantasy;
+            margin-left: 240px;
+            margin-top: 33px;
+        }
+        .teksttittel1 {
+            color: teal;
+            font-size: 25px;
+            font-family: fantasy;
+            margin-left: 240px;
+            margin-top: -40px;
+            
+            
+        }
+        .teksttittel4 {
+            color: teal;
+            font-size: 25px;
+            font-family: fantasy;
+            margin-left: 240px;
+            margin-top: 10px;
+            
+            
+        }
+        .undertittel {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 18px;
+            margin-left: 2px;
+            padding: 5px;
+            
+        }
+        .underundertittel {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 17px;
+            margin-left: 2px;
+            line-height: 35px;
+            padding: 5px;
+            
+        }
+        .teksten {
+            font-family:fantasy;
+            font-size: 20px;
+            margin-left: 2px;
+            padding: 5px;
+            margin-top: -4px;
+            width: 80%;
+            
+        }
+        .tekste {
+            font-size: 17px;
+            margin-left: 2px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            padding: 5px;
+
+            
+        }
+        .bunn {
+            margin-top: 360px;
+            height: 170px
+        }
+        .bunnvenstre {
+            text-align: center;
+            margin-top:-25px;
+            
+        }
+        .bunnhoyre {
+            text-align: center;
+ 
+             margin-top: -25px;
+            
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="bildeboks">
+    <div class="navbar container">
+        <a href="Hovednettside.html"><img class="logobilde" src="bilder/logo.png" alt="" ></a>
+        <div id="marginboks"></div>     
+        <a href="attraksjoner.html">Attraksjoner</a>
+        <a href="hotell.html">Hotell</a>
+        <a href="restauranter.html">Restauranter</a>
+        <a class="cta" href="http://localhost:5000"target="blank">Book nå</a>
+    </div>
+    <div id="teksttittel" class="card container">Hoteller</div>
+    </div>
+    <div id="margin"></div>
+
+    <div id="introduksjon" class="container">For å ha den perfekte overnattingen, trenger man den perfekte planleggingen.<br> Av planlegging så er oppholdning og der du bor det aller viktigste. <br>Her vil du finne våre beste forslag til hotell som tilbyr det aller beste du kan finne.<br> Enten om det er soverom eller frokost, vil du ikke finne noe bedre enn disse i Pakistan </div>
+<div class="marginboks"></div>
+
+    <div class="hotellmal container card">
+        <div class="hotelltekst">
+            <h2 class="tekstentittel">Islamabad Serena Hotel</h2><h2 class="teksttittel">5-stjerner<ion-icon name="star-outline"></ion-icon><ion-icon name="star-outline"></ion-icon><ion-icon name="star-outline"></ion-icon><ion-icon name="star-outline"></ion-icon><ion-icon name="star-outline"></ion-icon></h2><br><h3 class="undertittel">Basseng<ion-icon name="checkmark-outline"></ion-icon>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Wi-Fi innkludert<ion-icon name="checkmark-outline"></ion-icon>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Frokost inkludert<ion-icon name="checkmark-outline"></ion-icon></h3></h3><h3 class="underundertittel">Faisal-Moske - 19min<ion-icon name="car-outline"></ion-icon><br>Pakistan monumentet - 9min<ion-icon name="car-outline"></ion-icon><br>Islamabad flyplass - 16min<ion-icon name="car-outline"></ion-icon></h3>
+            <br><p class="teksten">Med en plassering i hjertet av Islamabad er det en selvfølge at det vil være den beste av de beste. Med 387 rom og de mest populære severdighetene i hovedstaden under 20min unna så er hotellet perfekt for turisten som vil oppleve alt sammen. </p>
+            <br><p class="tekste"> Trykk nål for kart    
+                <a href="https://www.google.com/maps/place/Islamabad+Serena+Hotel/@33.6807437,73.0400436,12.61z/data=!4m10!1m6!3m5!1s0x38dfc06e546426cf:0xf7b69122d3396404!2sIslamabad+Serena+Hotel!8m2!3d33.715253!4d73.1019763!3m2!1s0x38dfc06e546426cf:0xf7b69122d3396404!15sChpwYWtpc3RhbiBzZXJlbmEgaG90ZWwgbWFwcyIDiAEBkgEFaG90ZWw" target="blank">
+                    <ion-icon name="pin-outline"></ion-icon>
+                </a>
+            </p>
+             </div>
+             <!-- slidershow kilde - https://www.youtube.com/watch?v=9Irz0c-6UGw-->
+        <div class="slidershow">
+            <div class="slidershow middle">
+                <div class="slides">
+                    <input type="radio" name="r" id="r1" checked>
+                    <input type="radio" name="r" id="r2">
+                    <input type="radio" name="r" id="r3">
+                    <div class="slide s1">
+                        <img src="bilder/serena1.jpeg" alt="">
+                    </div>
+                    <div class="slide">
+                        <img src="bilder/serena2.webp" alt="">
+                    </div>
+                    <div class="slide">
+                        <img src="bilder/serena3.webp" alt="">
+                    </div>
+                </div>
+                <div class="navigation2">
+                    <label for="r1" class="bar2"></label>
+                    <label for="r2" class="bar2"></label>
+                    <label for="r3" class="bar2"></label>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    
+    
+
+
+    <div class="hotellmal1 container card">
+        <div class="hotelltekst1">
+            <h2 class="tekstentittel1">Nishat Hotel<br><br><h2 class="teksttittel1">5-stjerner<ion-icon name="star-outline"></ion-icon><ion-icon name="star-outline"></ion-icon><ion-icon name="star-outline"></ion-icon><ion-icon name="star-outline"></ion-icon><ion-icon name="star-outline"></ion-icon></h2><br><h3 class="undertittel">Basseng<ion-icon name="checkmark-outline"></ion-icon>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Parkering inkludert<ion-icon name="checkmark-outline"></ion-icon>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Frokost inkludert<ion-icon name="checkmark-outline"></ion-icon></h3><h3 class="underundertittel">Badshahi-Moske - 38min<ion-icon name="car-outline"></ion-icon><br>Lahore fort - 40min<ion-icon name="car-outline"></ion-icon><br>Wazir Khan moskeen - 51min<ion-icon name="car-outline"></ion-icon></h3>
+            <br><p class="teksten">Enda et hotell midt i en av storbyene i Pakistan. Nishat hotell er et av de beste hotellene i byen Lahore med flere gode fasiliteter for de som skal bo her. Dette hotellet vil være et godt utgangspunkt som del av en større reise. </p>
+            <br><p class="tekste"> Trykk nål for kart
+                <a href="https://www.google.com/maps/place/The+Nishat+Hotel/@31.4611377,74.2496885,13.59z/data=!4m9!1m2!2m1!1snishat+hotel+lahore+google+maps!3m5!1s0x3919022b2d5dfbe3:0x87bfdba67564a697!8m2!3d31.4672976!4d74.2648101!15sCh9uaXNoYXQgaG90ZWwgbGFob3JlIGdvb2dsZSBtYXBzIgOIAQGSAQVob3RlbA" target="blank">
+                    <ion-icon name="pin-outline"></ion-icon>
+                </a>
+            </p>
+             </div>
+        <div class="slidershow1">
+            <div class="slidershow1 middle1">
+                <div class="slides1">
+                    <input type="radio" name="l" id="l1" checked>
+                    <input type="radio" name="l" id="l2">
+                    <input type="radio" name="l" id="l3">
+                    <div class="lside1 l1">
+                        <img src="bilder/nishat1.webp" alt="">
+                    </div>
+                    <div class="lside1">
+                        <img src="bilder/nishat2.webp" alt="">
+                    </div>
+                    <div class="lside1">
+                        <img src="bilder/nishat3.webp" alt="">
+                    </div>
+                </div>
+                <div class="navigation1">
+                    <label for="l1" class="bar1"></label>
+                    <label for="l2" class="bar1"></label>
+                    <label for="l3" class="bar1"></label>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="hotellmal container card">
+        <div class="hotelltekst">
+            <h2 class="tekstentittel3">Islamabad Marriott Hotell</h2><h2 class="teksttittel3">4-stjerner<ion-icon name="star-outline"></ion-icon><ion-icon name="star-outline"></ion-icon><ion-icon name="star-outline"></ion-icon><ion-icon name="star-outline"></ion-icon></h2><br><h3 class="undertittel">Trening<ion-icon name="checkmark-outline"></ion-icon>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Frokost inkludert<ion-icon name="checkmark-outline"></ion-icon>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Basseng <ion-icon name="checkmark-outline"></ion-icon></h3><h3 class="underundertittel">Faisal-Moske - 16min<ion-icon name="car-outline"></ion-icon><br>Pakistan monumentet - 11min<ion-icon name="car-outline"></ion-icon><br>Dalam-e-koh- 25min<ion-icon name="car-outline"></ion-icon></h3>
+            <br><p class="teksten">Hvis du ser etter et hotell som er litt mer vennlig mot budsjettet men som fortsatt gir like mye så er Islamabad Marriott Hotellet ditt beste valg. Både plassert sentralt i Islamabad og i nærheten av lokale og populære turistattraksjoner. Man kan aldri gå galt med noe så perfekt.</p>
+            <br><p class="tekste"> Trykk nål for kart
+                <a href="https://www.google.com/maps/place/Islamabad+Marriott+Hotel/@33.7328747,73.0848896,17z/data=!3m1!4b1!4m5!3m4!1s0x38dfbff8b29e34cd:0x7f48885ae1392638!8m2!3d33.7328747!4d73.0870783" target="blank">
+                    <ion-icon name="pin-outline"></ion-icon>
+                </a>
+            </p>
+             </div>
+        <div class="slidershow2">
+            <div class="slidershow2 middle2">
+                <div class="slides2">
+                    <input type="radio" name="u" id="u1" checked>
+                    <input type="radio" name="u" id="u2">
+                    <input type="radio" name="u" id="u3">
+                    <div class="sidde1 u1">
+                        <img src="bilder/marr1.webp" alt="">
+                    </div>
+                    <div class="sidde1">
+                        <img src="bilder/marr2.webp" alt="">
+                    </div>
+                    <div class="sidde1">
+                        <img src="bilder/marr3.webp" alt="">
+                    </div>
+                </div>
+                <div class="navigation">
+                    <label for="u1" class="bar"></label>
+                    <label for="u2" class="bar"></label>
+                    <label for="u3" class="bar"></label>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+
+<div class="bunn" role="contentinfo">
+  <div class="bunn__inner">
+    <div class="bunnvenstre">
+      <h3 class="header">Send oss mail for å forbedre nettsiden vår!</h3>
+      <p><a class="bunn__mail" href="mailto:adventureplanners@gmail.com">adventureplanners@gmail.com</a></p>
+    </div>
+    <div class="bunnhoyre" aria-label="Sosiale medier">
+      <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><ion-icon size="large" name="logo-instagram"></ion-icon></a>
+      <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter"><ion-icon size="large" name="logo-twitter"></ion-icon></a>
+      <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><ion-icon size="large" name="logo-facebook"></ion-icon></a>
+    </div>
+  </div>
+</div>
+
+
+
+   
+    
+
+
+    
+
+
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

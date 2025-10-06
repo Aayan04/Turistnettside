@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opplev Pakistan</title>
+    <link rel="icon" type="image/icon" href="bilder/pakistan.png">
+    <style>
+        body {
+  margin: 0;
+  background-color: white;
+}
+
+.navbar {
+  width: 100%;
+  display: block;
+  transition: top 0.3s;
+  
+  
+}
+
+
+.navbar a {
+  float: left;
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  text-decoration: none;
+  font-size: 20px;
+  border-bottom: grey;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  list-style: none;
+  display: inline-block;
+  position: relative;
+  
+}
+
+.navbar a::after {
+  content: "";
+  height: 3px;
+  width: 0;
+  background: whitesmoke;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  transition: 0.5s;
+}
+/*https://www.youtube.com/watch?v=PgAZ8KzfhO8*/
+.navbar a:hover::after {
+  width: 100%;
+}
+
+
+#marginboks {
+  float: left;
+  height: 20px;
+  width: 24%;
+}
+.bildeboks {
+  width: 100%;
+  height: 680px;
+  background-image: url("bilder/pakifjell55.png");
+  background-color: rgb(0,0,0,0.2);
+}
+.logobilde {
+  width: 90px;
+  height:50px;
+  float: left;
+}
+
+
+
+.topptekst {
+  margin-top: -430px;
+  margin-left: 100px;
+  color: #ddd;
+  font-family: fantasy;
+  font-size: 30px;
+  
+
+}
+.innledning {
+  margin-left: 100px;
+  margin-top: 30px;
+  font-family: fantasy;
+  color: #ddd;
+  line-height: 30px;
+}
+
+.innled {
+  width: 850px;
+  font-size: 20px;
+  height: 350px;
+  
+}
+.intro {
+  width: 25%;
+  height: 60px;
+  font-size: 30px;
+  font-style: italic;
+  margin-top: 40px;
+  margin-left: 550px;
+  text-align: center;
+  vertical-align: initial;
+  border-radius: 16px;
+  padding: 40px 0;
+  border-style: solid;
+  border-color: teal;
+  
+}
+
+
+
+#boks1 {
+  grid-area: venstre;
+}
+#boks2 {
+  grid-area: hoyre;
+}
+#boks3 {
+  grid-area: d1;
+  font-size: 18px;
+  background-color: snow;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+#boks4 {
+  grid-area: d2;
+  background-image: url('bilder/madeinnpakistann.jpeg');
+  background-size: cover;
+}
+#boks5 {
+  grid-area: d3;
+  background-color: rgb(229, 255, 0);
+  background-image: url('bilder/k2.jpeg');
+  background-size: cover;
+}
+#boks6 {
+  grid-area: d4;
+  background-color:snow;
+  font-size: 18px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#boks4:hover .tekstbilde {
+  opacity: 1;
+  transition: 0.5s;
+}
+#boks5:hover .tekstbilde {
+  opacity: 1;
+  transition: 0.5s;
+}
+
+
+.storboks {
+  display: grid;
+  grid-template-areas: 
+  'venstre d1 d1 d1 d2 d2 d2 hoyre'
+  'venstre d3 d3 d3 d4 d4 d4 hoyre'
+  
+  ;
+  width: 100%;
+  height: 600px;
+  margin-top: 80px;
+}
+
+.storboks > div {
+  text-align: center;
+  
+}
+.undertittel {
+  color: teal;
+}
+.undertittel1 {
+  color: teal;
+  margin-bottom: 20px;
+}
+
+.tekstbilde {
+  
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.655);
+  width: 100%;
+  height: 100%;
+  transition: .5s;
+  opacity: 0;
+  color: black;
+  font-size:20px ;
+  text-align: center ;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#bunnboks {
+  margin-top: 150px;
+  background-image: url(bilder/bakgrunnnede.jpeg);
+  width: 100%;
+  height: 500px;
+}
+
+
+.bunntekst {
+  width: 50%;
+  height: 100%;
+  float: left;
+  background-color: rgb(0,0,0,0.7);
+  color: white;
+  /*Vertical align*/
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  /*Vertical align*/
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 13px;
+}
+.bunntekst1 {
+  width: 25%;
+  height: 100%;
+  float: left;
+  background-color: rgb(0,0,0,0.7);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  
+}
+
+
+ 
+    </style>
+</head>
+<body>
+
+
+  <!--Navbar kode-->
+    <div class="bildeboks"> 
+      <div class="navbar container">
+        <a href="Hovednettside.html"><img class="logobilde" src="bilder/logo.png" alt="" ></a>
+        <div id="marginboks"></div>     
+        <a href="attraksjoner.html">Attraksjoner</a>
+        <a href="hotell.html">Hotell</a>
+        <a href="restauranter.html">Restauranter</a>
+        <a class="cta" href="http://localhost:5000" target="blank">Book nå</a>
+    </div>
+     </div>
+
+
+     <!--Tekst på toppen-->
+
+      <div class="container">
+        <h1 class="topptekst">Våre erfaringer</h1>
+        <div class="innled"><p class= "innledning">Pakistan er beviset på at paradiset ligger i de tropiske delene av verden. Fra nord til sør så har landet uendelige muligheter for fornøyelse. Våre erfaringer kan direkte bestilles her og når du utforsker landet vil du være i trygge hender. Kom og utforsk med oss!</p></div>
+      </div>
+    
+     <div class="intro"><p>Visste du at..?</p></div>
+
+
+     <!--Fun facts-->
+     <div class="storboks container card">
+       <div id="boks1" class="litenboks"></div>
+       <div id="boks2" class="litenboks"></div>
+       <div id="boks3" class="litenboks">
+         <div id="box3"><h1 class="undertittel">Adventure</h1><h4 class="undertittel1">Planners Pakistan</h4><p>Hvis du spiller fotball, er det sannsynlig du har sparket<br> en ball produsert i Pakistan. Arbeidere i landet syr en stor del <br> av alle fotballer i verden. Omtrent 40% av alle fotballer i verden er <br>laget i Pakistan</p></div>
+       </div>
+       <div id="boks4" class="litenboks"> <div class="tekstbilde">Nesten all fotballproduksjon foregår i byen Sialkot</div> </div>
+       <div id="boks5" class="litenboks"><div class="tekstbilde">2. Høyeste fjell i verden: K2 (8611meter)</div></div>
+       <div id="boks6" class="litenboks"> <h1 class="undertittel">Adventure</h1> <h4 class="undertittel1">Planners Pakistan</h4><p>Noen av de høyeste fjellene i verden er <br>innenfor Pakistan sine grenser. Verdens andre høyeste fjell <br>etter Mount-Everest ligger i Pakistan. Den er best kjent som K2 <br>i verden og ligger i Gilgit-Baltistan distrikten</p>
+       </div>
+     </div>
+
+
+     <!--Fant fortsatt ikke det du lette etter?-->
+
+     <div class="bunn" role="contentinfo">
+      <div class="bunn__inner">
+        <div class="bunnvenstre">
+          <h3 class="header">Send oss mail for å forbedre nettsiden vår!</h3>
+          <p><a class="bunn__mail" href="mailto:adventureplanners@gmail.com">adventureplanners@gmail.com</a></p>
+        </div>
+        <div class="bunnhoyre" aria-label="Sosiale medier">
+          <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><ion-icon size="large" name="logo-instagram"></ion-icon></a>
+          <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter"><ion-icon size="large" name="logo-twitter"></ion-icon></a>
+          <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><ion-icon size="large" name="logo-facebook"></ion-icon></a>
+        </div>
+      </div>
+     </div>
+
+<!--Icons fra https://ionic.io/ionicons-->
+<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
+

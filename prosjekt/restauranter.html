@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restauranter</title>
+    <link rel="stylesheet" href="stilark.css">
+
+    <style>
+        #toppboks {
+            width: 100%;
+            height: 400px;
+        }
+        .tittel {
+            font-size: 30px;
+            font-family: fantasy;
+            color: teal;
+            margin-left: 175px;
+            margin-top: 210px;
+            
+            
+        }
+        .bilde {
+            width: 700px;
+            height: 450px;
+            background-image: url(bilder/mat.jpeg);
+            background-size: cover;
+            border-radius: 1350px;
+            margin-left: 660px;
+            margin-top: -350px;
+           
+        }
+        .titteltekstt {
+            font-family: fantasy;
+            font-size: 20px;
+            margin-right: 798px;
+            text-align: center;
+
+        }
+        .marginboks2 {
+    height: 180px;
+}
+        .restaurant {
+            width: 80%;
+            height: 400px;
+            align-content: center;
+            margin: auto;
+            border: 5px solid teal;
+            padding: 10px;
+            
+        }
+        .margin {
+  content: "";
+  height: 5px;
+  width: 30%;
+  background: teal;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  transition: 0.5s;
+  background-color: teal;
+  margin-left: 500px;
+ margin-bottom: -580px;
+}
+.margin2 {
+  content: "";
+  height: 5px;
+  width: 30%;
+  background: teal;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  transition: 0.5s;
+  background-color: teal;
+  margin-bottom: -2110px;
+  margin-left: 500px;
+}
+.margin3 {
+  content: "";
+  height: 5px;
+  width: 30%;
+  background: teal;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  transition: 0.5s;
+  background-color: teal;
+  margin-bottom: -3610px;
+  margin-left: 500px;
+}
+.margin4 {
+  content: "";
+  height: 5px;
+  width: 30%;
+  background: teal;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  transition: 0.5s;
+  background-color: teal;
+  margin-bottom: -5120px;
+  margin-left: 500px;
+}
+        #andaaz1 {
+            width: 50%;
+            height: 100%;
+            float: left;
+            background-image: url(bilder/andaaz4.jpeg);
+            background-size: cover;
+        }
+        #andaaz2 {
+            width: 50%;
+            height: 100%;
+            float: left;
+            background-image: url(bilder/andaaz2.jpeg);
+            background-size: cover;
+            
+        }
+        #monal1 {
+            width: 50%;
+            height: 100%;
+            float: left;
+            background-image: url(bilder/monal1.jpeg);
+            background-size: cover;
+        }
+        #monal2 {
+            width: 50%;
+            height: 100%;
+            float: left;
+            background-image: url(bilder/monal2.jpeg);
+            background-size: cover;
+            
+        }
+        #tusc1 {
+            width: 50%;
+            height: 100%;
+            float: left;
+            background-image: url(bilder/tusc1.webp);
+            background-size: cover;
+        }
+        #tusc2 {
+            width: 50%;
+            height: 100%;
+            float: left;
+            background-image: url(bilder/tusc3.jpeg);
+            background-size: cover;
+            
+        }
+        #t191 {
+            width: 50%;
+            height: 100%;
+            float: left;
+            background-image: url(bilder/19.jpeg);
+            background-size: cover;
+            
+        }
+        #t192 {
+            width: 50%;
+            height: 100%;
+            float: left;
+            background-image: url(bilder/191.jpeg);
+            background-size: cover;
+            
+        }
+        .restaurantnavn {
+            font-family: fantasy;
+            font-size: 40px;
+            color: teal;
+            text-align: center;
+            width: 100%;
+            height: 10px;
+            
+            
+        }
+        .boksnavn {
+            font-family: fantasy;
+            font-size: 28px;
+            color: teal;
+            text-align: center;
+            width: 100%;
+            height: 10px;
+            
+            
+        }
+        .innholdboks {
+            width: 100%;
+            height: 100px;
+            margin-top: 60px;
+            
+        }
+        .førstedel {
+            width: 33.333%;
+            height: 100%;
+            float: left;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .andredel {
+            width: 33.333%;
+            height: 100%;
+            float: left;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .tredjedel {
+            width: 33.3333%;
+            height: 100%;
+            float: left;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .innholdboks2 {
+            width: 100%;
+            height: 500px;
+            margin-top: 30px;
+        }
+        .først {
+            width: 40%;
+            height: 100%;
+            float: left;
+            text-align: center;
+        }
+        .mid {
+            width:20%;
+            height: 100%;
+            float: left;
+        }
+        .andre {
+            width: 40%;
+            height: 50%;
+            float: right;
+            background-image: url(bilder/bildeindian.jpeg);
+            background-size: cover;
+             align-content: center;
+            margin: auto;
+            border: 5px solid teal;
+            padding: 5px;
+            margin-top: -473px;
+            margin-right: 27px;
+            
+        }
+        .andre1 {
+            width: 40%;
+            height: 50%;
+            float: right;
+            background-image: url(bilder/monal4.jpeg);
+            background-size: cover;
+             align-content: center;
+            margin: auto;
+            border: 5px solid teal;
+            padding: 5px;
+            margin-top: -473px;
+            margin-right: 27px;
+            
+        }
+        .andre2 {
+            width: 40%;
+            height: 50%;
+            float: right;
+            background-image: url(bilder/tusc5.jpeg);
+            background-size: cover;
+             align-content: center;
+            margin: auto;
+            border: 5px solid teal;
+            padding: 5px;
+            margin-top: -473px;
+            margin-right: 27px;
+
+            
+        }
+        .andre3 {
+            width: 40%;
+            height: 50%;
+            float: right;
+            background-image: url(bilder/1911.png);
+            background-size: cover;
+             align-content: center;
+            margin: auto;
+            border: 5px solid teal;
+            padding: 5px;
+            margin-top: -473px;
+            margin-right: 27px;
+            
+        }
+        
+        .restauranttekst {
+            font-family: fantasy;
+            font-size:22px ;
+            text-align: center;
+            line-height: 40px;
+            margin-right: -100px;
+            margin-bottom: -80px;
+            padding: 7px;
+        
+            
+
+        }
+        .tekstbilde {
+  
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.655);
+  width: 102%;
+  height: 105%;
+  transition: .5s;
+  opacity: 0;
+  color: black;
+  font-size:20px ;
+  text-align: center ;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-left: -5px;
+  margin-top: -5px;
+}
+        .andre:hover .tekstbilde {
+            opacity: 1;
+            transition: 0.5s;
+ }
+ .andre1:hover .tekstbilde {
+            opacity: 1;
+            transition: 0.5s;
+ }
+ .andre2:hover .tekstbilde {
+            opacity: 1;
+            transition: 0.5s;
+ }
+ .andre3:hover .tekstbilde {
+            opacity: 1;
+            transition: 0.5s;
+ }
+
+ .bunn {
+            margin-top: 10px;
+            height: 170px
+        }
+        .bunnvenstre {
+            text-align: center;
+            margin-top:-25px;
+            
+        }
+        .bunnhoyre {
+            text-align: center;
+ 
+             margin-top: -25px;
+            
+        }
+        
+
+    </style>
+</head>
+<body>
+    <div class="navbar container">
+        <a href="Hovednettside.html"><img class="logobilde" src="bilder/logo.png" alt="" ></a>
+        <div id="marginboks"></div>     
+        <a href="attraksjoner.html">Attraksjoner</a>
+        <a href="hotell.html">Hotell</a>
+        <a href="restauranter.html">Restauranter</a>
+        <a class="cta" href="http://localhost:5000" target="blank">Book nå</a>
+    </div>
+
+   
+        <div class="teksttopp"><h1 class="tittel">Restauranter og mat</h1><br><p class="titteltekstt">Et av de mest sentrale tingene å gjøre under en reise <br>er å prøve utenlandsk mat. Derfor er vi her for å vise <br>deg våre beste valg for restauranter i Pakistan som<br> viser kulturen i form av god mat.</p></div>
+        <div class="bilde"></div>
+
+        <div class="marginboks2"></div>
+
+
+
+        <div class="restaurant container card">
+            <div id="andaaz1"></div>
+            <div id="andaaz2"></div>
+        </div>
+        <div class="margin"></div>
+        <div class="marginboks2"></div>
+        <div><h1 class="restaurantnavn">Andaaz Restaurant</h1></div>
+
+    <div class="innholdboks">
+        <div class="førstedel"><p class="boksnavn"><ion-icon name="pin-outline"></ion-icon> Lahore</p></div>
+        <div class="andredel"><p class="boksnavn">$$$$</p></div>
+        <div class="tredjedel"><p class="boksnavn">Meny<a href="https://andaazrestaurant.com/menu/"><ion-icon name="restaurant-outline"></ion-icon></p></a></div>
+    </div>
+    <div class="innholdboks2 container">
+        <div class="først"><p class="restauranttekst">Første restaurant på listen er restauranten Andaaz. Den er plassert i den populære "Lahore food street" og er en av de få restaurantene som alltid er fullbooket. Den unike og luksuriøse erfaringen er noe av det beste Pakistan har å tilby. I tillegg til en god restaurant er beliggenheten god, hvor man kan se Badshahi-moskeen fra sitteplassene.</p></div>
+        <div class="mid"></div>
+        <div class="andre"><div class="tekstbilde">Det finnes også en Andaaz restaurant i hovedstaden Islamabad</div></div>
+       
+    </div>
+
+
+    <div class="marginboks2"></div>
+
+    <div class="restaurant container card">
+        <div id="monal1"></div>
+        <div id="monal2"></div>
+    </div>
+    <div class="margin2"></div>
+    <div class="marginboks2"></div>
+    <div><h1 class="restaurantnavn">Monal Restaurant</h1></div>
+
+<div class="innholdboks">
+    <div class="førstedel"><p class="boksnavn"><ion-icon name="pin-outline"></ion-icon> Islamabad</p></div>
+    <div class="andredel"><p class="boksnavn">$$$</p></div>
+    <div class="tredjedel"><p class="boksnavn">Meny<a href="http://monal.themonal.com/?gallery=menu-2"><ion-icon name="restaurant-outline"></ion-icon></p></a></div>
+</div>
+<div class="innholdboks2 container">
+    <div class="først"><p class="restauranttekst">Sittende på toppen av et fjellområde har vi restauranten Monal. Med en utsikt over hele Islamabad og deler av Peshawar finnes det ingen annen restaurant i Pakistan som har en like god utsikt som denne har. Man betaler ikke bare for utsikten, maten er også et perfekt eksempel på pakistanske matretter. En klassisk pakistansk restaurant</p></div>
+    <div class="mid"></div>
+    <div class="andre1"><div class="tekstbilde">Hvis du kommer hit på natten, vil du få muligheten til å spise med dette utsiktet!</div></div>
+   
+</div>
+
+
+
+<div class="marginboks2"></div>
+
+<div class="restaurant container card">
+    <div id="tusc1"></div>
+    <div id="tusc2"></div>
+</div>
+<div class="margin3"></div>
+<div class="marginboks2"></div>
+<div><h1 class="restaurantnavn">Tuscany Courtyard</h1></div>
+
+<div class="innholdboks">
+<div class="førstedel"><p class="boksnavn"><ion-icon name="pin-outline"></ion-icon> Islamabad</p></div>
+<div class="andredel"><p class="boksnavn">$$$</p></div>
+<div class="tredjedel"><p class="boksnavn">Meny<a href="https://www.restaurantmenu.pk/tuscany-courtyard-islamabad-menu/"><ion-icon name="restaurant-outline"></ion-icon></p></a></div>
+</div>
+<div class="innholdboks2 container">
+<div class="først"><p class="restauranttekst">Her har vi et av de unike restaurantkjedene i Pakistan. Tuscany Courtyard er en italiensk restaurant som serverer italiensk mat sammen med andre vanlige internasjonale retter. Bare dette er en god nok grunn til å besøke restauranten. I et land dominert av pakistanske restauranter har alle lyst til å se hvordan utenlandske matkulturer blir representert. Kom og prøv du og!</p></div>
+<div class="mid"></div>
+<div class="andre2"><div class="tekstbilde">Tuscany Courtyard er et av de få store restaurantene som ikke hovedsakelig har pakistanske matretter</div></div>
+
+</div>
+</div>
+
+<div class="marginboks2"></div>
+
+
+
+<div class="restaurant container card">
+    <div id="t191"></div>
+    <div id="t192"></div>
+</div>
+<div class="margin4"></div>
+<div class="marginboks2"></div>
+<div><h1 class="restaurantnavn">1969 Restaurant</h1></div>
+<div class="innholdboks">
+<div class="førstedel"><p class="boksnavn"><ion-icon name="pin-outline"></ion-icon> Islamabad</p></div>
+<div class="andredel"><p class="boksnavn">$$</p></div>
+<div class="tredjedel"><p class="boksnavn">Meny<a href="https://www.restaurantmenu.pk/1969-restaurant-islamabad-menu/"><ion-icon name="restaurant-outline"></ion-icon></p></a></div>
+</div>
+<div class="innholdboks2 container">
+<div class="først"><p class="restauranttekst">Hvis du levde gjennom 1960-tallet i Pakistan vet du at det var en gyllen tid når det gjaldt mote og underholdning, og det fortjener noe som skal bygges for å huske det. 1969 Restauranten er en restaurant bygd til minne for denne tiden. Inni en restaurant med tema som 1960-tallet vil det være en veldig unik opplevelse, med fortsatt like god mat. Restauranten tilbyr både pakistansk og utenlandsk mat. </p></div>
+<div class="mid"></div>
+<div class="andre3"><div class="tekstbilde">Restauranten har både innendørs og utendørs plasser for spising.</div></div>
+
+</div>
+
+<div class="bunn" role="contentinfo">
+  <div class="bunn__inner">
+    <div class="bunnvenstre">
+      <h3 class="header">Send oss mail for å forbedre nettsiden vår!</h3>
+      <p><a class="bunn__mail" href="mailto:adventureplanners@gmail.com">adventureplanners@gmail.com</a></p>
+    </div>
+    <div class="bunnhoyre" aria-label="Sosiale medier">
+      <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><ion-icon size="large" name="logo-instagram"></ion-icon></a>
+      <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter"><ion-icon size="large" name="logo-twitter"></ion-icon></a>
+      <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><ion-icon size="large" name="logo-facebook"></ion-icon></a>
+    </div>
+  </div>
+</div>
+
+
+
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    
+    
+</body>
+</html>
+

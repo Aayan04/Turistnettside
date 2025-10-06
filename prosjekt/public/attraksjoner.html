@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attraksjoner</title>
+    <link rel="stylesheet" href="stilark.css">
+    <style>
+
+       
+        .slidershow {
+            margin-top: -400px; 
+            margin-left: 275px ;
+            border-radius: 150px;
+        }
+        .slidershow:hover {
+            border-radius: 0px;
+            transition: 0.5s;
+        }
+        .slidershow {
+            width: 750px;
+            height: 400px;
+            overflow: hidden;
+        }
+        .middle {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,50%);
+        }
+        .navigation {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+        }
+        .bar {
+            width: 50px;
+            height: 10px;
+            border: 2px solid#fff;
+            margin: 6px;
+            cursor:pointer;
+            transition: 0.4s;
+        }
+        .bar:hover {
+            background: #fff
+        }
+        input[name="r"] {
+            position: absolute;
+            visibility: hidden;
+        }
+        .slides {
+            width: 300%;
+            height: 100%;
+            display: flex;
+        }
+        .slide {
+            width: 33.617%;
+            transition: 0.6s;
+        }
+        .slide img{
+            width: 100%;
+            height: 100%;
+        }
+        #r1:checked ~ .s1 {
+            margin-left: 0;
+        }
+        #r2:checked ~ .s1 {
+            margin-left: -34%;
+        }
+        #r3:checked ~ .s1 {
+            margin-left: -67%;
+        }
+
+        #titteltekst {
+            width: 390px;
+            height: 50px;
+            margin-top: 200px;
+            margin-left: 90px;
+            text-align: center;
+            font-family: fantasy;
+            font-style: oblique;
+            color: teal;
+        }
+        #undertekst {
+            width: 390px;
+            height: 50px;
+            margin-top: 60px;
+            margin-left: 90px;
+            text-align: center;
+            font-family: fantasy;
+            font-size: 17px;
+            
+        }
+
+        .storboks2 {
+            margin-top: 125px;
+            width: 80%;
+            align-content: center;
+            margin-left: 130px;
+
+        }
+        .attraksjon1 {
+            
+            float: left;
+            width: 50%;
+            height: 100px;
+            text-align: center;
+            
+        }
+        .attraksjon11 {
+            
+            float: left;
+            width: 50%;
+            height: 100px;
+            text-align: center;
+            
+        }
+
+.boks1 {
+  grid-area: venstre;
+}
+.boks2 {
+  grid-area: hoyre;
+}
+.boks3 {
+  grid-area: d1;
+  font-size: 18px;
+  background-color: snow;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.boks4 {
+  grid-area: d2;
+  background-image: url('bilder/faisal4.png');
+  background-size: cover;
+  
+}
+.boks44 {
+  grid-area: d2;
+  background-image: url('bilder/centaurus.jpeg');
+  background-size: cover;
+  
+}
+.boks45 {
+  grid-area: d2;
+  background-image: url('bilder/nalla.jpeg');
+  background-size: cover;
+  
+}
+.boks5 {
+  grid-area: d3;
+  background-color: rgb(229, 255, 0);
+  background-image: url('bilder/badsh.png');
+  background-size: cover;
+}
+.boks55 {
+  grid-area: d3;
+  background-color: rgb(229, 255, 0);
+  background-image: url('bilder/minpak.png');
+  background-size: cover;
+}
+.boks56 {
+  grid-area: d3;
+  background-color: rgb(229, 255, 0);
+  background-image: url('bilder/khew.webp');
+  background-size: cover;
+}
+.boks6 {
+  grid-area: d4;
+  background-color:snow;
+  font-size: 18px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.boks4:hover .tekstbilde {
+  opacity: 1;
+  transition: 0.5s;
+}
+.boks44:hover .tekstbilde {
+  opacity: 1;
+  transition: 0.5s;
+}
+.boks45:hover .tekstbilde {
+  opacity: 1;
+  transition: 0.5s;
+}
+.boks5:hover .tekstbilde {
+  opacity: 1;
+  transition: 0.5s;
+}
+.boks55:hover .tekstbilde {
+  opacity: 1;
+  transition: 0.5s;
+}
+.boks56:hover .tekstbilde {
+  opacity: 1;
+  transition: 0.5s;
+}
+
+.storboks {
+  display: grid;
+  grid-template-areas: 
+  'venstre d1 d1 d1 d2 d2 d2 hoyre'
+  'venstre d3 d3 d3 d4 d4 d4 hoyre'
+  
+  ;
+  width: 100%;
+  height: 600px;
+  margin-bottom:-20px;
+}
+
+.storboks > div {
+  text-align: center;
+  
+}
+.undertittel {
+  color: teal;
+}
+.undertittel1 {
+  color: teal;
+  margin-bottom: 20px;
+}
+.tekstbilde {
+  
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.655);
+  width: 100%;
+  height: 100%;
+  transition: .5s;
+  opacity: 0;
+  color: black;
+  font-size:20px ;
+  text-align: center ;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.innhold {
+    font-size: 18px;
+    line-height: 30px;
+}
+#marginboks {
+    margin-bottom: 300px;
+}
+
+
+        
+
+
+    </style>
+</head>
+<body>
+
+
+    <div class="navbar">
+        <a href="Hovednettside.html"><img class="logobilde" src="bilder/logo.png" alt="" ></a>
+        <div id="marginboks"></div>     
+        <a href="attraksjoner.html">Attraksjoner</a>
+        <a href="hotell.html">Hotell</a>
+        <a href="restauranter.html">Restauranter</a>
+        <a href="http://localhost:5000" target="blank">Book nå</a>
+    </div>
+    
+    
+
+   <!--Slideshow kode-->
+        <div id="slidershow">
+            
+            <div class="slidershow middle">
+                <div class="slides">
+                    <input type="radio" name="r" id="r1" checked>
+                    <input type="radio" name="r" id="r2">
+                    <input type="radio" name="r" id="r3">
+                    <div class="slide s1">
+                        <img src="bilder/badshahi.jpeg" alt="">
+                    </div>
+                    <div class="slide">
+                        <img src="bilder/monument.jpeg" alt="">
+                    </div>
+                    <div class="slide">
+                        <img src="bilder/shangrila.jpeg" alt="">
+                    </div>
+                </div>
+                <div class="navigation">
+                    <label for="r1" class="bar"></label>
+                    <label for="r2" class="bar"></label>
+                    <label for="r3" class="bar"></label>
+                </div>
+            </div>
+        </div>
+    
+    <div id="titteltekst"><h1>Våre beste attraksjoner</h1></div>
+    <div id="undertekst"><h3>Enten om det er skog, elver eller til og med moskeer så har Pakistan flere muligheter for turistattraksjoner. Her vil du finne våre beste forslag til turistattraksjoner du burde besøke</h3></div>
+
+    <div class="storboks2">
+        <div class="attraksjon1"></div>
+        <div class="attraksjon11"></div>
+        
+    </div>
+    <div class="storboks2">
+        <div class="attraksjon1"></div>
+        <div class="attraksjon11"></div>
+        
+    </div>
+
+
+    <div class="storboks">
+        <div class="boks1" class="litenboks"></div>
+        <div class="boks2" class="litenboks"></div>
+        <div class="boks3" class="litenboks">
+          <div class="box3"><h1 class="undertittel">Faisal-moskeen</h1><p class="innhold">Først på lista har vi moskeer i Pakistan. Faisal moskeen er Pakistan´s største <br>moske og et av de største i verden. Det er en populær turistattraksjon på grunn av dens nydelige og unike arkitektur. Med en befinnelse i hovedstaden Islamabad, så finnes det ikke noe bedre valg når man er interessert i religiøse attraksjoner.</p></div>
+        </div>
+        <div class="boks4" class="litenboks"> <div class="tekstbilde">Faisal moskeen er et av de største moskeene i den islamske verden</div> </div>
+        <div class="boks5" class="litenboks"><div class="tekstbilde">Badshahi moskeen ble bygd i 1673</div></div>
+        <div class="boks6" class="litenboks"> <h1 class="undertittel">Badshahi-moskeen</h1><p class="innhold">Vår andre moske er Badshahi moskeen. Med rød sandstein vil enhver få <br>et inntrykk av at den har en historisk verdi. Moskeen ble ble bygd i 1600-tallet <br>og er fortsatt i veldig god tilstand idag. I Pakistan kommer den<br> nummer 3 på lista om størrelse men denne moskeen gir en unik følelse man<br> ikke kan få andre steder. Du kan absolutt ikke gå glipp av denne.</p>
+        </div>
+      </div>
+      <div class="marginboks"></div>
+      <div class="storboks2">
+        <div class="attraksjon1"></div>
+        <div class="attraksjon11"></div>
+        
+    </div>
+
+<div class="margin">
+      <div class="storboks">
+        <div class="boks1" class="litenboks"></div>
+        <div class="boks2" class="litenboks"></div>
+        <div class="boks3" class="litenboks">
+          <div class="box3"><h1 class="undertittel">Islamabad</h1><p class="innhold">Pakistan har ikke bare religiøse attraksjoner. Byene er også svært viktige når man vil oppleve så mye så mulig. Hovedstaden er plassert i provinsen Punjab med over 2 millioner innbyggere. Det er flere spennende ting å gjøre her. Enten om det er museer, parker eller historiske monumenter så vil du garantert finne noe gøy å gjøre her. </p></div>
+        </div>
+        <div class="boks44" class="litenboks"> <div class="tekstbilde">I motsetning til andre byer, er Islamabad fullstending omringet av fjell</div> </div>
+        <div class="boks55" class="litenboks"><div class="tekstbilde">Lahore har mange nydelige parker og natuerområder du kan utforske</div></div>
+        <div class="boks6" class="litenboks"> <h1 class="undertittel">Lahore</h1><p class="innhold">Lahore er et av de største byene i Pakistan sammen med Islamabad. Med nærmere 10 millioner innbyggere er det gatene i byen som er et av de største attraksjonene. Gatekjøkkener og pakistanske restauranter ligger i hvert eneste hjørne og det er alltid nye ting å prøve. I tillegg til mat og drikke kan man også finne monumenter slik som tårnet "Minar-e-Pakistan"</p>
+        </div>
+      </div>
+    </div>
+
+</div>
+<div class="marginboks"></div>
+<div class="storboks2">
+  <div class="attraksjon1"></div>
+  <div class="attraksjon11"></div>
+  
+</div>
+
+
+<div class="margin">
+    <div class="storboks">
+      <div class="boks1" class="litenboks"></div>
+      <div class="boks2" class="litenboks"></div>
+      <div class="boks3" class="litenboks">
+        <div class="box3"><h1 class="undertittel">Naltar Valley</h1><p class="innhold">Til slutt har vi naturområder, og de er minst like eller enda mer spennende enn resten av Pakistan. Naltar valley er et av de mest populære turistområdene i naturen, og det er den av god grunn. Dette området er hjemmet til flere nydelige innsjøer og fjellandskap som kan til og med likne Norge sitt. Det er det sanne paradis på jord </p></div>
+      </div>
+      <div class="boks45" class="litenboks"> <div class="tekstbilde">Denne dalen er en spesielt variert dal, enten om det er fjorder til snødekkete fjell så har den alt sammen</div> </div>
+      <div class="boks56" class="litenboks"><div class="tekstbilde">Overraskende nok, så er den totalte vekten av alt saltet inne i gruven rundt 6,7 milliarder tonn.</div></div>
+      <div class="boks6" class="litenboks"> <h1 class="undertittel">Khewra-saltgruve</h1><p class="innhold">Dette er noe vi kan garantere du aldri har sett før. Khewra saltgruve er en gruve hvor det kjente rosa saltet blir utvinnet. Ikke bare det, men de har gjort gruven om til en attraksjon man kan gå inn i! Inne finner du spor av historien som kan dateres helt tilbake til år 322 f.kr. Definitivt et interessant sted å dra til.</p>
+      </div>
+    </div>
+  </div>
+  
+</div>
+<div class="marginboks"></div>
+<div class="storboks2">
+  <div class="attraksjon1"></div>
+  <div class="attraksjon11"></div>
+  
+</div>
+
+<div class="bunn" role="contentinfo">
+  <div class="bunn__inner">
+    <div class="bunnvenstre">
+      <h3 class="header">Send oss mail for å forbedre nettsiden vår!</h3>
+      <p><a class="bunn__mail" href="mailto:adventureplanners@gmail.com">adventureplanners@gmail.com</a></p>
+    </div>
+    <div class="bunnhoyre" aria-label="Sosiale medier">
+      <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><ion-icon size="large" name="logo-instagram"></ion-icon></a>
+      <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter"><ion-icon size="large" name="logo-twitter"></ion-icon></a>
+      <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><ion-icon size="large" name="logo-facebook"></ion-icon></a>
+    </div>
+  </div>
+</div>
+
+
+<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+
+    
+</body>
+</html>
+

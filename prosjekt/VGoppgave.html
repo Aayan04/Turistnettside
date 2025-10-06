@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opplev Pakistan</title>
+    <link rel="icon" type="image/icon" href="bilder/pakistan.png">
+    <style>
+        body {
+  margin: 0;
+  background-color: white;
+}
+
+.navbar {
+  width: 100%;
+  display: block;
+  transition: top 0.3s;
+  
+  
+}
+
+
+.navbar a {
+  float: left;
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  text-decoration: none;
+  font-size: 20px;
+  border-bottom: grey;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  list-style: none;
+  display: inline-block;
+  position: relative;
+  
+}
+
+.navbar a::after {
+  content: "";
+  height: 3px;
+  width: 0;
+  background: whitesmoke;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  transition: 0.5s;
+}
+/*https://www.youtube.com/watch?v=PgAZ8KzfhO8*/
+.navbar a:hover::after {
+  width: 100%;
+}
+
+
+#marginboks {
+  float: left;
+  height: 20px;
+  width: 24%;
+}
+.bildeboks {
+  width: 100%;
+  height: 680px;
+  background-image: url("bilder/berlin.jpeg");
+  background-size: cover;
+  background-color: rgb(0,0,0,0.5);
+}
+.logobilde {
+  width: 90px;
+  height:50px;
+  float: left;
+}
+
+
+
+.topptekst {
+  margin-top: -430px;
+  margin-left: 100px;
+  color: #ddd;
+  font-family: fantasy;
+  font-size: 30px;
+ 
+  
+
+}
+.innledning {
+  margin-left: 100px;
+  margin-top: 30px;
+  font-family: fantasy;
+  color: #ddd;
+  line-height: 30px;
+  background-color: rgba(0, 0, 0, 0.397);
+}
+
+.innled {
+  width: 850px;
+  font-size: 20px;
+  height: 350px;
+  
+}
+.intro {
+  width: 25%;
+  height: 60px;
+  font-size: 30px;
+  font-style: italic;
+  margin-top: 40px;
+  margin-left: 550px;
+  text-align: center;
+  vertical-align: initial;
+  border-radius: 16px;
+  padding: 40px 0;
+  border-style: solid;
+  border-color: teal;
+  
+}
+
+
+
+#boks1 {
+  grid-area: venstre;
+}
+#boks2 {
+  grid-area: hoyre;
+}
+#boks3 {
+  grid-area: d1;
+  font-size: 18px;
+  background-color: snow;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+#boks4 {
+  grid-area: d2;
+  background-image: url('bilder/berlin1.jpeg');
+  background-size: cover;
+}
+#boks5 {
+  grid-area: d3;
+  background-color: rgb(229, 255, 0);
+  background-image: url('bilder/berlin2.jpeg');
+  background-size: cover;
+}
+#boks6 {
+  grid-area: d4;
+  background-color:snow;
+  font-size: 18px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#boks4:hover .tekstbilde {
+  opacity: 1.1;
+  transition: 0.5s;
+}
+#boks5:hover .tekstbilde {
+  opacity: 1.1;
+  transition: 0.5s;
+}
+
+
+.storboks {
+  display: grid;
+  grid-template-areas: 
+  'venstre d1 d1 d1 d2 d2 d2 hoyre'
+  'venstre d3 d3 d3 d4 d4 d4 hoyre'
+  
+  ;
+  width: 100%;
+  height: 600px;
+  margin-top: 80px;
+}
+
+.storboks > div {
+  text-align: center;
+  
+}
+.undertittel {
+  color: teal;
+}
+.undertittel1 {
+  color: teal;
+  margin-bottom: 20px;
+}
+
+.tekstbilde {
+  
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.655);
+  width: 100%;
+  height: 100%;
+  transition: .5s;
+  opacity: 0;
+  color: black;
+  font-size:20px ;
+  text-align: center ;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#bunnboks {
+  margin-top: 150px;
+  background-image: url(bilder/berlin4.jpeg);
+  background-size: cover;
+  width: 100%;
+  height: 500px;
+}
+
+
+.bunntekst {
+  width: 50%;
+  height: 100%;
+  float: left;
+  background-color: rgb(0,0,0,0.7);
+  color: white;
+  /*Vertical align*/
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  /*Vertical align*/
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 13px;
+}
+.bunntekst1 {
+  width: 25%;
+  height: 100%;
+  float: left;
+  background-color: rgb(0,0,0,0.7);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  
+}
+
+
+ 
+    </style>
+</head>
+<body>
+
+
+  <!--Navbar kode-->
+    <div class="bildeboks"> 
+      <div class="navbar">
+        <a href="Hovednettside.html"><img class="logobilde" src="bilder/logo.png" alt="" ></a>
+        <div id="marginboks"></div>     
+        <a href="attraksjoner.html">Attractions</a>
+        <a href="hotell.html">Hotels</a>
+        <a href="restauranter.html">Restaurants</a>
+        <a href="http://localhost:5000" target="blank">Book now</a>
+    </div>
+     </div>
+
+
+     <!--Tekst på toppen-->
+
+      <h1 class="topptekst">Our experience</h1>
+      <div class="innled"><p class= "innledning">There is much to experience. Great museums and sights await. Visit classics like the Fernsehturm or Museum Island, and explore exciting new houses like the Neue Nationalgalerie. From theatre to opera, musicals and concerts, the capital city offers a wide range of events.</p></div>
+    
+     <div class="intro"><p>Did you know..?</p></div>
+
+
+     <!--Fun facts-->
+     <div class="storboks">
+       <div id="boks1" class="litenboks"></div>
+       <div id="boks2" class="litenboks"></div>
+       <div id="boks3" class="litenboks">
+         <div id="box3"><h1 class="undertittel">Adventure</h1><h4 class="undertittel1">Planners Berlin</h4><p>Berlin is 9 times bigger than Paris. Berlin is nine times <br>the size of Paris but with a way smaller population which <br>is why it seems so spacious and airy</p></div>
+       </div>
+       <div id="boks4" class="litenboks"> <div class="tekstbilde">Berlin is the capital city of Germany</div> </div>
+       <div id="boks5" class="litenboks"><div class="tekstbilde">While the government spends millions cleaning up the <br>graffiti, the tourists and civilians seem to love it.</div></div>
+       <div id="boks6" class="litenboks"> <h1 class="undertittel">Adventure</h1> <h4 class="undertittel1">Planners Berlin</h4><p>The graffiti is awesome. But it costs the city €35 million<br> a year. Over €35 million is spent every year on cleaning <br>up Berlin’s crazy amount of graffiti (we like to call <br>it street art). Yet as if by magic, it reappears <br>without fail year on year… Mysterious.</p>
+       </div>
+     </div>
+
+
+     <!--Fant fortsatt ikke det du lette etter?-->
+
+     <div id="bunnboks">
+       <div class="bunntekst"><h1>Fant fortsatt ikke det du lette etter?</h1><h3>Send oss mail og hjelp oss med å forbedre nettsiden! </h3><p>Adventureplanners@gmail.com</p></div>
+       <div class="bunntekst1"></div>
+       <div class="bunntekst1"> <ion-icon size="large" name="logo-instagram"></ion-icon> <ion-icon size="large" name="logo-twitter"></ion-icon><ion-icon size="large" name="logo-facebook"></ion-icon>
+
+
+       </div>
+    
+     </div>
+
+<!--Icons fra https://ionic.io/ionicons-->
+<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
+
